@@ -1,0 +1,216 @@
+{
+  "outputs/2026-10-19_snn_cone/results/e7_s1_windows/window_stats.csv": {
+    "bytes": 7556,
+    "sha256": "64511fa98a1bb2139d235c8f59e84db13b24f478821de726caf239df6bae71f2",
+    "columns": [
+      "source",
+      "rate_rel_change",
+      "pop_rate_corr",
+      "cv_clean",
+      "cv_fault",
+      "neurons_count_changed",
+      "spikes_exact",
+      "spikes_exact_late",
+      "spikes_within2",
+      "pair_corr_clean_mean",
+      "pair_corr_fault_mean",
+      "pair_corr_agreement",
+      "gained",
+      "lost"
+    ],
+    "rows": 32
+  },
+  "outputs/2026-10-21_snn_detect_v5/results/cone_h_n32768/cone.csv": {
+    "bytes": 33869,
+    "sha256": "70c38e9efa3f8080a2083582da4087b877a6cc29bc91930cf649db08ce8688d0",
+    "columns": [
+      "source",
+      "step",
+      "state_div"
+    ],
+    "rows": 2560
+  },
+  "paper/figures/TikZ_draw/fig_mechanism_svg.py": {
+    "bytes": 16131,
+    "sha256": "a8d85f8cc1f7ef01b78b3f9e885d1ce86b04cede79da8a47b5ae8272050ec2be"
+  },
+  "paper/figures/TikZ_draw/fig_pipeline_svg.py": {
+    "bytes": 10994,
+    "sha256": "a1447981076a384de2e2b76d051acadef6ca5f46f66b91c463c746fdf1ce8658"
+  },
+  "paper/figures/data/snn_c1_real_window/data/raster_full.csv": {
+    "bytes": 286015,
+    "sha256": "05fc6d6a98da9a7cd86c1196c42491f445807971dcc0aacddb958fd1ccf614eb",
+    "columns": [
+      "step",
+      "neuron",
+      "order",
+      "category"
+    ],
+    "rows": 10851
+  },
+  "paper/figures/data/snn_c1_real_window/source/pgy_paper.mplstyle": {
+    "bytes": 1107,
+    "sha256": "11d91a11118b469b10901d5ff3de45fdc2a1604b52f8476c21d7a72cbba92779"
+  },
+  "paper/figures/data/snn_c1_real_window/source/plot_figure.py": {
+    "bytes": 2664,
+    "sha256": "45d7ed672c5c2c5f2f9b2fab4075e6bcfd6dc21e34de3ecd585917ee656803fa"
+  },
+  "paper/figures/data/snn_cone/data/cone_median.csv": {
+    "bytes": 272683,
+    "sha256": "fe3244c3f01ef78f0ddcb6f0d2464b6d8217648db6e3b64f3f4fa5fe5959bd16",
+    "columns": [
+      "net",
+      "delay",
+      "n_rec",
+      "step",
+      "state_div_median",
+      "state_div_q1",
+      "state_div_q3",
+      "ever_spike_div_median",
+      "cum_rel_count_diff_median"
+    ],
+    "rows": 4064
+  },
+  "paper/figures/data/snn_cone/data/detect_e2e.csv": {
+    "bytes": 14699,
+    "sha256": "6bc7a6b6a641f7707a338de009e8ca53d4d3cce2cc3a27a3bc22c5a7189fa824",
+    "columns": [
+      "config",
+      "k",
+      "faults",
+      "dmr_detected",
+      "located",
+      "no_alarm",
+      "extra_alarms",
+      "verify_ms",
+      "repair_ms",
+      "replay_ms",
+      "replay_over_verify_plus_repair",
+      "mismatches"
+    ],
+    "rows": 180
+  },
+  "paper/figures/data/snn_cone/data/genn.csv": {
+    "bytes": 463,
+    "sha256": "d30d33362b94b26ec67e4167713d00433156391c18598a8eee624ccb72226e0f",
+    "columns": [
+      "n_rec",
+      "span",
+      "ms_per_step",
+      "rate_per_step"
+    ],
+    "rows": 14
+  },
+  "paper/figures/data/snn_cone/data/latency.csv": {
+    "bytes": 7299,
+    "sha256": "28aa0d0ddee7d7ce7867003a45b7e47dbd0f4b8edde42fbf1368a88e82d53b5e",
+    "columns": [
+      "net",
+      "delay",
+      "n_rec",
+      "L_over_d",
+      "repair_ms",
+      "replay_ms",
+      "ratio",
+      "ratio_min",
+      "ratio_max",
+      "wins",
+      "sources",
+      "active_median",
+      "mean_cone_frac"
+    ],
+    "rows": 58
+  },
+  "paper/figures/data/snn_cone/data/numbers.json": {
+    "bytes": 123035,
+    "sha256": "276634efd0dd76a57cee7677b42ab24658a65afb2726e8c34845d7a6c1cb6b4f"
+  },
+  "paper/figures/data/snn_cone/data/scale.csv": {
+    "bytes": 2090,
+    "sha256": "2f09e1beb32375c080318d2393a0b9060d4e5f1b13f1dde2527ab7d0ada8d74c",
+    "columns": [
+      "net",
+      "delay",
+      "n_rec",
+      "logfree_repair_ms",
+      "replay_ms",
+      "ratio",
+      "ratio_min",
+      "ratio_max",
+      "trace_repair_L1_ms",
+      "trace_replay_L1_ms",
+      "trace_ratio_L1",
+      "plain_ms_step",
+      "snapshot_ms_step",
+      "tracelog_ms_step",
+      "ckcopy_ms"
+    ],
+    "rows": 12
+  },
+  "paper/figures/data/snn_cone/data/window_latency.csv": {
+    "bytes": 10531,
+    "sha256": "bc21b7699bed9dde704a845013ff7b09375288474a2f8bf409e503a4d3bff6a6",
+    "columns": [
+      "net",
+      "dmin",
+      "dmax",
+      "n_rec",
+      "L_tiles",
+      "L_steps",
+      "repair_ms",
+      "replay_ms",
+      "ratio",
+      "ratio_min",
+      "ratio_max",
+      "wins",
+      "sources",
+      "active_median",
+      "mismatches",
+      "v1_trace_repair_ms",
+      "mean_cone_frac",
+      "policy",
+      "policy_ms",
+      "best_ms"
+    ],
+    "rows": 63
+  },
+  "paper/figures/data/snn_cone/data/window_multi.csv": {
+    "bytes": 903,
+    "sha256": "764599445400ce5a1b1223d1e900dae1ff70d3b2e1af940cceaf8b824221a6d0",
+    "columns": [
+      "net",
+      "faults",
+      "repair_ms",
+      "replay_ms",
+      "ratio",
+      "mismatches"
+    ],
+    "rows": 18
+  },
+  "paper/figures/data/snn_cone/source/pgy_paper.mplstyle": {
+    "bytes": 1107,
+    "sha256": "11d91a11118b469b10901d5ff3de45fdc2a1604b52f8476c21d7a72cbba92779"
+  },
+  "paper/figures/data/snn_cone/source/plot_figures.py": {
+    "bytes": 18303,
+    "sha256": "e459ac8cda7fd23ae1db8dec56cb3370831d7d28278dae804581df7fe858f4a3"
+  },
+  "paper/figures/data/snn_pipeline/data/pipeline.json": {
+    "bytes": 54871,
+    "sha256": "d66d03af04f1acc06de6247e10c191587f88cf3814a1bab58ec0a4b56ca33e9d"
+  },
+  "paper/figures/data/snn_pipeline/data/snapshot_0.png": {
+    "bytes": 7064,
+    "sha256": "00a3a3d9488a92e06c2d9709102e0a4fde8c65d43cce75fdd686941d8deb60a0"
+  },
+  "paper/figures/data/snn_pipeline/data/snapshot_1.png": {
+    "bytes": 7360,
+    "sha256": "efe84e92f6a374638c84deca38f07645dcf01bf0a2f2186887bb094f432ea184"
+  },
+  "paper/figures/data/snn_pipeline/data/snapshot_2.png": {
+    "bytes": 7417,
+    "sha256": "1734a0b45dc8fab475a79509f953d0cceaf1b23e140b25b54eb5b164e7e40957"
+  }
+}

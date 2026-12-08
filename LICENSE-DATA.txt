@@ -1,0 +1,4 @@
+The data files (*.csv, *.json, *.png) in this archive are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+The scripts (*.py, *.mplstyle) are licensed under the MIT License in LICENSE-CODE.txt.
